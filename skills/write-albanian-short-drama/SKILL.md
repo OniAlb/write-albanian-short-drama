@@ -21,6 +21,7 @@ For this project, use the authored guides when useful:
 - [Format profiles](references/storytelling/format-profiles.md)
 - [Story review guide](references/storytelling/review-guide.md)
 - [Production tool evaluation](references/production-tool-evaluation.md) when selecting or comparing media providers, models, plans, or APIs.
+- [Series promotional package](references/series-promo-package.md) when planning teasers, recaps, opening/closing elements, and release copy for a series.
 
 When installed on its own, use the principles below without assuming those
 files are available.
@@ -47,11 +48,19 @@ from one shared story and asset canon:
    action, duration, dialogue owner, visual references, and continuity links.
 6. Provider-ready prompt drafts, subtitle/localization notes, asset manifest,
    version labels, and a focused review checklist when useful.
+7. For serialized work, include a coordinated audience-facing package in the
+   plan: series teaser/trailer concept, episode summary and recap/"previously
+   on" options, intro/outro direction, and short promotional copy/cutdowns.
+   Mark optional pieces by release platform and spoiler policy; read
+   [Series promotional package](references/series-promo-package.md).
 
 Keep these as editable drafts. Prefer structured tables or simple JSON/CSV only
 when they make coordination easier. Maintain stable IDs and carry approved
 character, voice, look, and location anchors forward instead of rewriting them
 from scratch for every shot. Mark changes to locked story or asset facts.
+Tie promotional material to the approved story and asset canon, and label
+unapproved promotional concepts as drafts. Do not invent story events or
+present proposed AI footage as footage that exists.
 
 ## Offer production alternatives
 

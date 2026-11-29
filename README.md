@@ -8,6 +8,10 @@ such as human realism, character continuity, Albanian performance, and cost per
 usable shot. Provider/model choice stays configurable; the skill does not call
 providers or spend credits.
 
+For serialized projects, the production plan can also include a spoiler-aware
+series teaser, episode summaries and recaps, intro/outro direction, and
+platform-ready promotional copy, all tied to the approved story and asset canon.
+
 ## Install in Claude
 
 For Claude chat or Cowork, download [`downloads/write-albanian-short-drama.zip`](downloads/write-albanian-short-drama.zip) and upload it at **Customize → Skills → + Create skill → Upload a skill**. Enable the skill in your skills list. This requires Code execution to be enabled in Claude.
