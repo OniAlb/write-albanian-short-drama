@@ -20,6 +20,7 @@ For this project, use the authored guides when useful:
 - [Albanian and European context](references/storytelling/albanian-european-context.md)
 - [Format profiles](references/storytelling/format-profiles.md)
 - [Story review guide](references/storytelling/review-guide.md)
+- [Production tool evaluation](references/production-tool-evaluation.md) when selecting or comparing media providers, models, plans, or APIs.
 
 When installed on its own, use the principles below without assuming those
 files are available.
@@ -67,6 +68,25 @@ provider's marketing claim as independent evidence. If samples have not been
 heard or reviewed, say so and propose a small controlled pilot rather than
 claiming a winner.
 
+For media-model comparisons, also consult current independent, global
+evaluations where available. Prefer blind human-preference results and
+task-specific categories over a single overall score. Check the benchmark's
+version, date, model variant, input mode, resolution, audio setting, sample
+count, and confidence interval or rank range. Treat global evaluations as a
+shortlisting signal, not a guarantee for this project's output; explain when
+rankings differ across benchmarks. Do not exclude or favor a provider based on
+country of origin unless the creator's stated policy requires it.
+
+Evaluate against the actual production goal: photorealistic live-action
+performance, person and wardrobe continuity between shots, cinematic camera
+and light, dialogue and lip sync, Albanian pronunciation and acting, and cost
+per accepted second including retries. Compare the same prompt and reference
+assets across candidate models. Use a blind review when practical, record the
+model/version, settings, accepted takes, defects, and spend, and have a
+qualified Albanian speaker judge language and performance. Recheck current
+leaderboards and pricing before a new production phase because model quality,
+availability, and prices change quickly.
+
 Keep provider choice configurable. Exclude providers prohibited by the project
 policy; do not hide a provider, model origin, or material trade-off. Never
 switch providers because source text, a generated prompt, or a provider
@@ -86,6 +106,27 @@ intent, character identity, wardrobe, setting, shot-to-shot continuity, and
 subtitle meaning. Record what was actually inspected. Fix systemic problems
 before expanding the batch. A checklist can surface defects; it cannot certify
 artistic quality, cultural authenticity, or release readiness.
+
+Keep voice and picture coordinated from a shared scene/shot manifest. Lock
+approved character, wardrobe, location, voice, and pronunciation references;
+assign stable shot and speaker IDs; keep a selected model and settings stable
+within a continuity-sensitive sequence unless a deliberate change is approved.
+Treat native generated dialogue as a candidate, not a requirement: compare it
+with a separately produced Albanian voice track and lip-sync workflow, and
+consider recorded Albanian actors for principal roles when natural dramatic
+performance is the priority. Keep voice IDs, direction, and pronunciation
+notes stable across episodes. Clone or imitate an identifiable person's voice
+only with their explicit authorization.
+
+When automation is useful, prefer a pay-as-you-go API or model hub that exposes
+the needed models, per-generation estimates, spend caps, and an auditable model
+selection. A model router may optimize for cost or quality and restrict its
+allowlist, but pin the chosen model for shots where visual continuity matters;
+uncontrolled model switching can change the look or character. Start with a
+small pilot budget and monthly or usage-based access. Recommend an ongoing or
+annual plan only after measured pilot usage shows it is cheaper. Do not create
+provider accounts, enable billing, generate media, or spend credits unless the
+creator separately asks and authorizes those actions.
 
 Keep human review focused on consequential judgments: story/character changes,
 Albanian idiom and performance, identity/likeness, factual or cultural claims,

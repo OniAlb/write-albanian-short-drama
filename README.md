@@ -2,6 +2,12 @@
 
 A standalone prompt skill for original short-form drama and authorized adaptations, centered on Albanian writing and grounded European context. When requested, it coordinates a production handoff across voice direction, character visuals, shot lists, subtitles, and continuity.
 
+For production tool selection, it can use current independent global benchmarks
+as one input, then recommend a controlled pilot based on series-specific needs
+such as human realism, character continuity, Albanian performance, and cost per
+usable shot. Provider/model choice stays configurable; the skill does not call
+providers or spend credits.
+
 ## Install in Claude
 
 For Claude chat or Cowork, download [`downloads/write-albanian-short-drama.zip`](downloads/write-albanian-short-drama.zip) and upload it at **Customize → Skills → + Create skill → Upload a skill**. Enable the skill in your skills list. This requires Code execution to be enabled in Claude.
